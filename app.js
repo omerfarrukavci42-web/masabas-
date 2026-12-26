@@ -1,6 +1,6 @@
 // =========================================================================
 // GERÇEK ZAMANLI (CANLI) FIREBASE BAĞLANTISI — ÖNCEDEN AYARLANDI
-const FIREBASE_DB_URL = "https://masabasi-c386e-default-rtdb.firebaseio.com";
+const FIREBASE_DB_URL = "https://masabasi-c386e-default-rtdb.europe-west1.firebasedatabase.app";
 // =========================================================================
 
 const GIFTS = [
